@@ -1,3 +1,5 @@
+> **The current terms are at https://ckenisell.github.io/resume-relay/terms.html** (they also cover Resume Relay subscriptions). This page is kept for older links.
+
 # Terms of use
 
 These terms cover Resume Relay and its screen apps (Resume Relay Live Poster for Roku, Android, Fire TV and Google

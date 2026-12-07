@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume Relay: stop in one room, resume in another</title>
+<meta name="claude:search" content="A dark, poster-style product website for Resume Relay, home theater software that copies resume points between players and shows live movie posters outside rooms. It has a how-it-works diagram, app screenshots, animated poster screens, a pricing section with a player-count price calculator, an FAQ, and Terms, Refund and Privacy pages.">
+<meta name="description" content="Resume Relay copies resume points and watched marks between your Zidoo players, Plex and Jellyfin, and puts a live movie poster outside every room. Free to download.">
+<meta property="og:title" content="Resume Relay">
+<meta property="og:description" content="Stop in one room, resume in another. Free for Zidoo, Plex and Jellyfin; Live Poster for Kaleidescape, Apple TV and PlayStation by yearly subscription.">
+<meta property="og:image" content="https://ckenisell.github.io/resume-relay/img/social.png">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="">Resume Relay</a>
+    <nav>
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#live-poster">Live Poster</a>
+      <a href="#pricing">Pricing</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="btn go small" style="gap:0" href="https://github.com/ckenisell/resume-relay/releases/latest">Download<span class="dl-long">&nbsp;free</span></a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================================================================ HERO -->
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">For home theaters with more than one room</div>
+      <h1>Stop in one room. <span>Resume in another.</span></h1>
+      <p class="lead">Pause a movie on the Zidoo in the living room, walk to the bedroom, and press Resume. Resume Relay copies
+        your place to every other player, to the exact second, all by itself.</p>
+      <div class="btns">
+        <a class="btn go" href="https://github.com/ckenisell/resume-relay/releases/latest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download free</a>
+        <a class="btn" href="#pricing">See prices</a>
+      </div>
+      <p class="fine">Windows · Ubuntu · Docker and NAS (Synology, uGreen and others) · Free for Zidoo, Plex and Jellyfin</p>
+    </div>
+
+    <!-- Two rooms: the resume point travels from one TV to the other -->
+    <svg class="relay" viewBox="0 0 560 400" role="img" aria-label="A movie stopped at 1:02:25 in the living room is copied to the bedroom, which resumes at 1:02:25.">
+      <rect class="room" x="10" y="40" width="240" height="250" rx="18"/>
+      <rect class="room" x="310" y="40" width="240" height="250" rx="18"/>
+      <text class="label" x="34" y="74">LIVING ROOM</text>
+      <text class="label" x="334" y="74">BEDROOM</text>
+      <!-- TVs with posters -->
+      <rect class="tv" x="34" y="92" width="192" height="118" rx="8"/>
+      <rect class="tv" x="334" y="92" width="192" height="118" rx="8"/>
+      <image href="img/poster-starfall-canyon.jpg" x="96" y="98" width="68" height="102" preserveAspectRatio="xMidYMid slice"/>
+      <image href="img/poster-starfall-canyon.jpg" x="396" y="98" width="68" height="102" preserveAspectRatio="xMidYMid slice" opacity=".35">
+        <animate attributeName="opacity" values=".35;.35;1;1;.35" keyTimes="0;.45;.55;.92;1" dur="6s" repeatCount="indefinite"/>
+      </image>
+      <!-- progress bars -->
+      <rect class="bar-bg" x="34" y="228" width="192" height="8" rx="4"/>
+      <rect class="bar" x="34" y="228" width="119" height="8" rx="4"/>
+      <rect class="bar-bg" x="334" y="228" width="192" height="8" rx="4"/>
+      <rect class="bar" x="334" y="228" width="0" height="8" rx="4">
+        <animate attributeName="width" values="0;0;119;119;0" keyTimes="0;.45;.55;.92;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <text class="time" x="34" y="268">1:02:25</text>
+      <text class="small" x="120" y="268">Stopped</text>
+      <text class="time" x="334" y="268" opacity="0">1:02:25
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.56;.92;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+      <text class="small" x="420" y="268" opacity="0">Ready to resume
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.56;.92;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+      <!-- the relay -->
+      <path id="hop" class="path" d="M153 240 C 180 380, 380 380, 453 240"/>
+      <circle class="hub" cx="303" cy="345" r="30"/>
+      <image href="img/icon.png" x="285" y="327" width="36" height="36"/>
+      <circle class="dot" r="8" opacity="0">
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.1;.5;1" calcMode="linear"><mpath href="#hop"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.1;.48;.52;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+    </svg>
+  </div>
+</section>
+
+<!-- ================================================================ HOW IT WORKS -->
+<section class="alt" id="how">
+  <div class="wrap center">
+    <div class="eyebrow">How it works</div>
+    <h2>Three steps, and you don't do any of them</h2>
+    <p class="lead">Resume Relay runs quietly on a computer or NAS in your home and watches every player on your network.</p>
+    <div class="steps" style="text-align:left">
+      <div class="step"><div class="num">1</div>
+        <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="12" width="52" height="32" rx="5" stroke="#F0B44C" stroke-width="3"/><rect x="24" y="21" width="5" height="14" rx="1.5" fill="#F0B44C"/><rect x="35" y="21" width="5" height="14" rx="1.5" fill="#F0B44C"/><path d="M22 52h20" stroke="#9C99B5" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>You stop watching</h3>
+        <p>On any Zidoo, or in Plex or Jellyfin. A short stop counts too.</p></div>
+      <div class="step"><div class="num">2</div>
+        <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="22" stroke="#F0B44C" stroke-width="3" stroke-dasharray="6 5"/><path d="M27 23l13 9-13 9z" fill="#F0B44C"/><path d="M50 14l4 4-4 4" stroke="#F0B44C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>It copies your place</h3>
+        <p>Within seconds, the exact second you stopped at goes to every other player that has the same file.</p></div>
+      <div class="step"><div class="num">3</div>
+        <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="12" width="52" height="32" rx="5" stroke="#73C79B" stroke-width="3"/><path d="M28 21l12 7-12 7z" fill="#73C79B"/><path d="M22 52h20" stroke="#9C99B5" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>You press Resume, anywhere</h3>
+        <p>In another room, the movie or episode picks up right where you left it. Finished ones are marked watched everywhere.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ ACTIVITY -->
+<section>
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">See every copy</div>
+      <h2>A card for every stop</h2>
+      <p class="lead">The Activity tab shows what stopped, where, and where it was copied.</p>
+      <ul class="ticks">
+        <li><b>✓ copied</b>, <b>◷ waiting</b> for a player that's asleep, or <b>– skipped</b> when another room doesn't have the file.</li>
+        <li><b>Reset Progress</b> clears a title on every player with one click.</li>
+        <li>Players that were off catch up as soon as they're back on.</li>
+        <li>Open it from any phone, tablet or computer in your home.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Resume Relay · Activity</span></div>
+        <img src="img/shot-activity.webp" alt="The Activity tab: Glass Harbor S01E03 stopped at 32:40 in the Home Theater and copied to the Living Room and Bedroom; Starfall Canyon stopped at 1:02:25 in the Living Room and copied to the Bedroom." width="1600" height="1180" ></div>
+      <p class="caption">The real app. Titles and posters shown are invented.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ LIVE POSTER -->
+<section class="alt" id="live-poster">
+  <div class="wrap center">
+    <div class="eyebrow">Live Poster</div>
+    <h2>A marquee outside every room</h2>
+    <p class="lead">Turn a TV on its side (or use a tablet) outside each room. It shows the poster of what that room is
+      playing, and a slideshow when nothing is. Free apps for Roku, Fire TV, Android and Google TV.</p>
+    <div class="tvs">
+      <figure class="ptv" style="margin:0"><div class="screen">
+        <img src="img/screen-copper-key.jpg" alt="Coming Soon: The Copper Key">
+        <img src="img/screen-echo-ridge.jpg" alt="Coming Soon: Echo Ridge">
+        <img src="img/screen-falling-stars.jpg" alt="Highly Acclaimed: Night of Falling Stars"></div>
+        <div class="stand"></div><figcaption>Bedroom · slideshow</figcaption></figure>
+      <figure class="ptv big" style="margin:0"><div class="screen">
+        <img src="img/screen-starfall-canyon.jpg" alt="Now Showing: Starfall Canyon"></div>
+        <div class="stand"></div><figcaption>Home Theater · Now Showing</figcaption></figure>
+      <figure class="ptv" style="margin:0"><div class="screen">
+        <img src="img/screen-orchard-road.jpg" alt="Recently Watched: Orchard Road">
+        <img src="img/screen-glass-harbor.jpg" alt="Highly Acclaimed: Glass Harbor">
+        <img src="img/screen-lantern-season.jpg" alt="Recently Watched: Lantern Season"></div>
+        <div class="stand"></div><figcaption>Living Room · slideshow</figcaption></figure>
+    </div>
+    <div class="chips">
+      <span class="chip"><b>Now Showing</b> what's playing</span>
+      <span class="chip">Coming Soon</span><span class="chip">Recently Watched</span><span class="chip">Recently Added</span>
+      <span class="chip">Highly Acclaimed</span><span class="chip">Feature Presentation</span><span class="chip">Trivia</span>
+      <span class="chip">Sports Scores</span><span class="chip">Your own themes</span>
+    </div>
+    <p class="caption" style="margin-top:18px">Posters shown are invented, from the app's demo.</p>
+  </div>
+</section>
+
+<!-- ================================================================ WORKS WITH -->
+<section>
+  <div class="wrap center">
+    <div class="eyebrow">Works with</div>
+    <h2>The players already in your home</h2>
+    <div class="works">
+      <div><span class="dotc" style="background:#6FA8F5"></span><br>Zidoo<small>Free</small></div>
+      <div><span class="dotc" style="background:#F0B44C"></span><br>Plex<small>Free</small></div>
+      <div><span class="dotc" style="background:#A985F2"></span><br>Jellyfin<small>Free</small></div>
+      <div><span class="dotc" style="background:#7399BD"></span><br>Kaleidescape<small>Live Poster · subscription</small></div>
+      <div><span class="dotc" style="background:#A1A1A6"></span><br>Apple TV<small>Live Poster · subscription</small></div>
+      <div><span class="dotc" style="background:#4C7BF4"></span><br>PlayStation 5<small>Live Poster · subscription</small></div>
+    </div>
+    <p class="caption" style="margin-top:16px">Resume Relay isn't made by, endorsed by or affiliated with these companies. Their names belong to them.</p>
+
+    <div class="fp" style="text-align:left">
+      <div>
+        <h3>Free, forever <span class="tag">$0</span></h3>
+        <ul class="ticks">
+          <li>Resume points and watched marks copied between Zidoos, Plex and Jellyfin, in every direction</li>
+          <li>Activity, Progress Reset and Watch Sync tabs</li>
+          <li>Live Poster for what plays on a Zidoo, Plex or Jellyfin</li>
+          <li>Live Poster screen apps for Roku, Fire TV, Android and Google TV</li>
+        </ul>
+      </div>
+      <div class="paid">
+        <h3>Yearly subscription <span class="tag amber">10 days free</span></h3>
+        <ul class="ticks">
+          <li><b>Kaleidescape:</b> Live Poster shows the movie it's playing, with its own cover</li>
+          <li><b>Apple TV:</b> Live Poster shows what it plays, including streaming apps</li>
+          <li><b>PlayStation 5:</b> Live Poster shows the game being played, for every PlayStation account in your home</li>
+          <li>Try each player free for 10 days. No card needed.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ PRICING -->
+<section class="alt" id="pricing">
+  <div class="wrap center">
+    <div class="eyebrow">Pricing</div>
+    <h2>Pay only for the players you add</h2>
+    <p class="lead">A yearly subscription per Kaleidescape, Apple TV or PlayStation setup. Everything else is free.</p>
+
+    <div class="prices" style="text-align:left">
+      <div class="price">
+        <h3>One player</h3>
+        <div class="icons"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span></div>
+        <div class="amt"><sup>$</sup>80</div><div class="per">per year</div>
+        <ul><li>Any one Kaleidescape, Apple TV or PlayStation setup</li><li>Renews yearly; cancel any time</li></ul>
+      </div>
+      <div class="price">
+        <h3>Two players</h3>
+        <div class="icons"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span></div>
+        <div class="amt"><sup>$</sup>120</div><div class="per">per year · $80 + $40</div>
+        <ul><li>Each player after the first is $40</li><li>Add one any time from the app</li></ul>
+      </div>
+      <div class="price best">
+        <div class="ribbon">Best value</div>
+        <h3>Triple Play</h3>
+        <div class="icons"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span></div>
+        <div class="amt"><sup>$</sup>140</div><div class="per">per year · any 3 players</div>
+        <ul><li>Any mix: say a Kaleidescape, an Apple TV and your PlayStation</li><li>$40 for each player beyond 3</li></ul>
+      </div>
+    </div>
+
+    <div class="calc" aria-live="polite">
+      <label for="n">How many players?</label>
+      <div>
+        <div class="stepper"><button type="button" id="minus" aria-label="One fewer">−</button><output id="n">1</output><button type="button" id="plus" aria-label="One more">+</button></div>
+        <div class="dots" id="dots" style="margin-top:10px"></div>
+      </div>
+      <div class="total"><b id="total">$80</b> <span class="muted">/ year</span><small id="plan">One player</small></div>
+    </div>
+    <p class="caption" style="margin-top:18px">Prices in US dollars. Sales tax or VAT is added at checkout where it applies.
+      A PlayStation counts as one player for your whole home, however many PlayStation accounts it covers.</p>
+  </div>
+</section>
+
+<!-- ================================================================ HOW BUYING WORKS -->
+<section>
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Right inside the app</div>
+      <h2>Try it, subscribe, done</h2>
+      <p class="lead">Everything happens on the player's card in Resume Relay. Nothing to copy, no codes to type.</p>
+      <div class="flow two">
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Free trial</h3><p>Start 10 free days on any player. No card.</p></div>
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+          <h3>Subscribe</h3><p>A secure checkout from Paddle, our reseller, opens in your browser.</p></div>
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>It switches on</h3><p>Within a minute the player is covered. Nothing to type.</p></div>
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F0B44C" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+          <h3>Manage it</h3><p>Change your card, get receipts or cancel from Settings.</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Resume Relay · Players</span></div>
+        <img src="img/shot-activation.webp" alt="Two player cards: a Kaleidescape active with a tester code, and an Apple TV on a free trial with a Subscribe button." width="1600" height="470"></div>
+      <p class="caption">Player cards in the real app: an Apple TV on its free trial, with Subscribe on its card.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ FAQ -->
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">Questions</div><h2>Good to know</h2></div>
+    <div class="faq">
+      <details open><summary>Do I need a subscription to use Resume Relay?</summary>
+        <p>No. Copying resume points and watched marks between Zidoos, Plex and Jellyfin is free, and so is Live Poster for
+          those players. A subscription is only for following a Kaleidescape, an Apple TV or a PlayStation 5 on Live Poster.</p></details>
+      <details><summary>What does the free trial include?</summary>
+        <p>Ten days of everything a subscription gives that player, with no card and nothing to cancel. Each player can
+          have one free trial.</p></details>
+      <details><summary>How does renewal work, and how do I cancel?</summary>
+        <p>Subscriptions renew once a year on the date you subscribed, and you're emailed a receipt each time. Cancel any
+          time with <b>Manage subscription</b> in Resume Relay's Settings, or from the link in your receipt. Your players
+          stay covered until the end of the year you've paid for.</p></details>
+      <details><summary>Can I get a refund?</summary>
+        <p>Yes. Ask within 30 days of any payment, including a renewal, and you get your money back, no questions asked.
+          See the <a href="refunds.html">refund policy</a>.</p></details>
+      <details><summary>What if I replace an Apple TV or move a player?</summary>
+        <p>Use <b>Move to another player</b> on its card. Its place on your subscription is freed for the new one, a few
+          times a year.</p></details>
+      <details><summary>Why does a PlayStation count as one player?</summary>
+        <p>Sony doesn't say which console an account is playing on, so Resume Relay covers your whole home's PlayStation
+          accounts as one player.</p></details>
+      <details><summary>Who handles the payment?</summary>
+        <p>Paddle.com, our online reseller and merchant of record. Paddle processes your payment and sends your receipts;
+          your card details never reach Resume Relay or me.</p></details>
+      <details><summary>What do I need to run it?</summary>
+        <p>A Windows 10 or 11 PC, an Ubuntu computer, or a NAS that runs Docker (Synology, uGreen, QNAP, Unraid, TrueNAS),
+          left on while you watch, and Zidoo players with Home Theater 5.1.11 or newer. Plex and Jellyfin are optional.
+          <a href="https://github.com/ckenisell/resume-relay#requirements">Full requirements</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <h2>Ready to stop walking back?</h2>
+    <p class="lead">Download Resume Relay free. Add a Kaleidescape, Apple TV or PlayStation when you're ready.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn go" href="https://github.com/ckenisell/resume-relay/releases/latest">Download free</a>
+      <a class="btn" href="https://discord.gg/wqxfxFBDpd">Join the Discord</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="./" style="color:var(--text);display:flex;margin-bottom:10px"><img src="img/icon.png" alt="">Resume Relay</a>
+        <p>Made and sold by William C. Kenisell III (Chet Kenisell), Texas, USA.</p>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="mailto:ckenisell@hotmail.com">ckenisell@hotmail.com</a>
+        <a href="tel:+15124890298">(512) 489-0298</a>
+        <a href="https://discord.gg/wqxfxFBDpd">Discord</a>
+        <a href="https://github.com/ckenisell/resume-relay">Downloads and guide</a>
+      </div>
+      <div>
+        <h4>Policies</h4>
+        <a href="terms.html">Terms and Conditions</a>
+        <a href="refunds.html">Refund Policy</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="legal">Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record
+      for all our orders. Paddle provides all customer service inquiries and handles returns.</div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const price = n => n <= 0 ? 0 : n === 1 ? 80 : n === 2 ? 120 : 140 + 40 * (n - 3);
+  const plan = n => n === 1 ? "One player" : n === 2 ? "Two players: $80 + $40" : n === 3 ? "Triple Play" : `Triple Play + ${n - 3} more at $40 each`;
+  let n = 1;
+  const draw = () => {
+    document.getElementById("n").textContent = n;
+    document.getElementById("total").textContent = "$" + price(n);
+    document.getElementById("plan").textContent = plan(n);
+    document.getElementById("dots").innerHTML = "<i></i>".repeat(n);
+    document.getElementById("minus").disabled = n <= 1;
+  };
+  document.getElementById("minus").onclick = () => { if (n > 1) { n--; draw(); } };
+  document.getElementById("plus").onclick = () => { if (n < 10) { n++; draw(); } };
+  draw();
+})();
+</script>
+</body>
+</html>

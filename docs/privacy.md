@@ -1,3 +1,5 @@
+> **The current privacy policy is at https://ckenisell.github.io/resume-relay/privacy.html** (they also cover Resume Relay subscriptions). This page is kept for older links.
+
 # Privacy policy: Resume Relay and the Resume Relay Live Poster screen apps
 
 _Last updated: November 23, 2026_

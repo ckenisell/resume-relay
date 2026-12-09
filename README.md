@@ -31,6 +31,9 @@ Resume Relay is free to download. If it saves you some walking, you can
 
 - **Works with Plex and Jellyfin too.** Sign in in Settings and add your Plex or Jellyfin users: resume points and
   watched marks then sync between the Zidoos, Plex and Jellyfin, in every direction.
+- **And with Kodi on an NVIDIA Shield** (free, new in 1.0.6-beta.7). A Kodi works like a Zidoo: its stops are copied
+  everywhere and everything is copied to it, it's on Progress Reset and Watch Sync, and Live Poster shows what it plays.
+  See [Kodi (NVIDIA Shield)](#kodi-nvidia-shield).
 - **Live Poster.** A TV or tablet outside each room shows the poster of what's playing there (on a Zidoo, Plex,
   Jellyfin, a Kaleidescape or an Apple TV), and a slideshow when nothing is: Coming Soon, Recently Watched, Recently
   Added, Highly Acclaimed, a Feature Presentation and Trivia. See [Live Poster](#live-poster).
@@ -80,7 +83,8 @@ Resume Relay is free to download. If it saves you some walking, you can
   - **Docker**, for example on a **Synology** NAS (DSM 7.2 or later, with Container Manager), a
     **uGreen** NAS (UGOS Pro, with the Docker app), QNAP, Unraid or TrueNAS. Intel/AMD and ARM
     (64-bit) are both supported. The container must use **host networking**.
-- Zidoo players with **Home Theater v5.1.11 (code 5111) or newer**
+- Zidoo players with **Home Theater v5.1.11 (code 5111) or newer**, and/or **Kodi** (19 or newer) on an
+  **NVIDIA Shield** or another Android TV box
 - Optional: a **Plex Media Server** or **Jellyfin** (10.9 or newer) server that reads the same network share as the Zidoos
 - Your video files on a network share (SMB or NFS) that all players use, so each file has the same
   path everywhere
@@ -89,11 +93,11 @@ Resume Relay is free to download. If it saves you some walking, you can
 
 ## First run
 
-A new install opens **Easy Setup** by itself. Tick what you have (Zidoo, Plex, Jellyfin, Kaleidescape, Apple TV), and
+A new install opens **Easy Setup** by itself. Tick what you have (Zidoo, Kodi, Plex, Jellyfin, Kaleidescape, Apple TV), and
 it walks you through the rest:
 
-1. **Finding your players.** It scans the network for Zidoos, Kaleidescapes and Apple TVs, one kind at a time, and you
-   give each one a room name (an Apple TV is paired here too).
+1. **Finding your players.** It scans the network for Zidoos, Kodis, Kaleidescapes and Apple TVs, one kind at a time,
+   and you give each one a room name (an Apple TV, and a Kodi's Android TV box, are paired here too).
 2. **Plex and Jellyfin.** Sign in, and add the users whose progress you want copied.
 3. **Netflix** (with an Apple TV): optional, so Live Poster can show what Netflix plays.
 4. **Badges:** optional pictures for the Activity tab.
@@ -119,6 +123,23 @@ The **Plex** card in **Settings** (the gear tab) sets it up:
 
 Plex counts a file as finished at about 90% (its default), so finishing in Plex marks it watched on the Zidoos. If
 Plex doesn't keep a very early resume point (a stop in the first minute), the Activity chip says so.
+
+## Kodi (NVIDIA Shield)
+
+New in 1.0.6-beta.7, free. Resume Relay talks to Kodi itself, so it works with Kodi on an NVIDIA Shield or any other
+Android TV box:
+
+1. **In Kodi**, open **Settings → Services → Control** and turn on **Allow remote control from applications on other
+   systems** (no password needed). Play your files from the same network share as your other players (SMB or NFS).
+2. **In Resume Relay**, press **Scan network** (or **Add by IP address**): the Kodi is named after Kodi's device name.
+3. **Pair** on its card once: the box shows a 6-character code on the TV; type it in. Then its power button wakes the box
+   and opens Kodi, or puts it to sleep, and **Open Kodi** opens Kodi, like a Zidoo's Home Theater button. Copies for it
+   wait while Kodi is closed, and go through when it opens.
+
+Kodi may spell the NAS differently from the Zidoos (`smb://NAS/...` and `smb://10.0.0.56/...`): files still match.
+Special features that Kodi's library doesn't list are found by their path. Live Poster shows what Kodi plays (its
+poster from Kodi's artwork), and Kodi's library is a library like the others for Recently Added, Highly Acclaimed
+(Kodi's IMDb or TMDB rating), the Feature Presentation list and trivia.
 
 ## Jellyfin
 

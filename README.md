@@ -29,13 +29,14 @@ Resume Relay is free to download. If it saves you some walking, you can
 
 ## What it does
 
-- **Works with Plex and Jellyfin too.** Sign in in Settings and add your Plex or Jellyfin users: resume points and
-  watched marks then sync between the Zidoos, Plex and Jellyfin, in every direction.
+- **Works with Plex, Jellyfin and Emby too.** Sign in in Settings and add your Plex, Jellyfin or Emby users: resume
+  points and watched marks then sync between the Zidoos, Plex, Jellyfin and Emby, in every direction. (Emby is new in
+  1.0.6-beta.9: see [Emby](#emby).)
 - **And with Kodi on an NVIDIA Shield** (free, new in 1.0.6-beta.7). A Kodi works like a Zidoo: its stops are copied
   everywhere and everything is copied to it, it's on Progress Reset and Watch Sync, and Live Poster shows what it plays.
   See [Kodi (NVIDIA Shield)](#kodi-nvidia-shield).
-- **Live Poster.** A TV or tablet outside each room shows the poster of what's playing there (on a Zidoo, Plex,
-  Jellyfin, a Kaleidescape or an Apple TV), and a slideshow when nothing is: Coming Soon, Recently Watched, Recently
+- **Live Poster.** A TV or tablet outside each room shows the poster of what's playing there (on a Zidoo, Kodi, Plex,
+  Jellyfin, Emby, a Kaleidescape or an Apple TV), and a slideshow when nothing is: Coming Soon, Recently Watched, Recently
   Added, Highly Acclaimed, a Feature Presentation and Trivia. See [Live Poster](#live-poster).
 - **Copies resume points between rooms automatically.** Within seconds of stopping, the same file
   on every other player resumes where you left off, to the exact second. Movies, TV episodes and
@@ -85,7 +86,7 @@ Resume Relay is free to download. If it saves you some walking, you can
     (64-bit) are both supported. The container must use **host networking**.
 - Zidoo players with **Home Theater v5.1.11 (code 5111) or newer**, and/or **Kodi** (19 or newer) on an
   **NVIDIA Shield** or another Android TV box
-- Optional: a **Plex Media Server** or **Jellyfin** (10.9 or newer) server that reads the same network share as the Zidoos
+- Optional: a **Plex Media Server**, **Jellyfin** (10.9 or newer) or **Emby** server that reads the same network share as the Zidoos
 - Your video files on a network share (SMB or NFS) that all players use, so each file has the same
   path everywhere
 - To turn players on from the app (Wake-on-LAN): the player in standby (not unplugged), on a
@@ -93,12 +94,12 @@ Resume Relay is free to download. If it saves you some walking, you can
 
 ## First run
 
-A new install opens **Easy Setup** by itself. Tick what you have (Zidoo, Kodi, Plex, Jellyfin, Kaleidescape, Apple TV), and
+A new install opens **Easy Setup** by itself. Tick what you have (Zidoo, Kodi, Plex, Jellyfin, Emby, Kaleidescape, Apple TV), and
 it walks you through the rest:
 
 1. **Finding your players.** It scans the network for Zidoos, Kodis, Kaleidescapes and Apple TVs, one kind at a time,
    and you give each one a room name (an Apple TV, and a Kodi's Android TV box, are paired here too).
-2. **Plex and Jellyfin.** Sign in, and add the users whose progress you want copied.
+2. **Plex, Jellyfin and Emby.** Sign in, and add the users whose progress you want copied.
 3. **Netflix** (with an Apple TV): optional, so Live Poster can show what Netflix plays.
 4. **Badges:** optional pictures for the Activity tab.
 5. **Copying.** With two or more players, choose to start copying now, or to stay in **Watch-only** mode, which shows
@@ -158,6 +159,22 @@ Finishing a file in Jellyfin (it counts 90% as finished by default) marks it wat
 Acclaimed never uses Jellyfin's own ratings: a title Plex or a Zidoo also has keeps their rating, and a title only
 Jellyfin has is rated by TMDB (looked up by the TMDB number Jellyfin keeps).
 
+## Emby
+
+Free, new in 1.0.6-beta.9. Jellyfin began as a copy of Emby, so the **Emby** card in **Settings** works the same way as
+Jellyfin's:
+
+1. **Your server.** Resume Relay finds Emby on the network by itself, or type its address (like `10.0.0.30:8096`).
+2. **Sign in as an Emby administrator**: a **user name and password** (Resume Relay keeps only the sign-in Emby gives
+   back, never the password), or an **API key** from Emby's server settings. Emby has no Quick Connect. Emby Premiere
+   isn't needed.
+3. **Folders (optional)**, as on the Plex and Jellyfin cards.
+4. **Add users.** Each becomes a player card on the Players tab, in green.
+
+Emby users get everything Jellyfin users do: copies in every direction (special features and trailer files included),
+Progress Reset, Watch Sync, Catch Up, Sync libraries, Special feature names, and Live Poster (what they play, and
+Emby's libraries in Recently Added, Highly Acclaimed, the Feature Presentation list and trivia).
+
 ## Live Poster
 
 A TV, stick or tablet hung outside a room shows the poster of what that room is playing, framed by a foreground of your
@@ -167,7 +184,7 @@ own design ("NOW SHOWING"…), and a slideshow when nothing is:
 - **Recently Watched:** the last 10 titles watched on the players you choose, from what Resume Relay saw and the
   players' own history.
 - **Recently Added:** the 10 newest movies and TV shows in your libraries (its built-in foreground says Now Available).
-- **Highly Acclaimed:** movies and series rated 8.0 or higher (or your own minimum) in your Plex, Zidoo and Jellyfin
+- **Highly Acclaimed:** movies and series rated 8.0 or higher (or your own minimum) in your Plex, Zidoo, Kodi, Jellyfin and Emby
   libraries: IMDb's rating, else TMDB's, else Rotten Tomatoes' audience score. 10 picked at random each round.
 - **Feature Presentation:** one movie, or one season of a TV show, that each screen chooses for itself, once per round.
 - **Trivia:** a few questions each round, each as two pictures in a row (the question, then its answer): from

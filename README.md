@@ -31,8 +31,8 @@ Resume Relay is free to download. If it saves you some walking, you can
 
 - **Works with Plex, Jellyfin and Emby too.** Sign in in Settings and add your Plex, Jellyfin or Emby users: resume
   points and watched marks then sync between the Zidoos, Plex, Jellyfin and Emby, in every direction. (Emby is new in
-  1.0.6-beta.9: see [Emby](#emby).)
-- **And with Kodi on an NVIDIA Shield** (free, new in 1.0.6-beta.7). A Kodi works like a Zidoo: its stops are copied
+  1.0.6: see [Emby](#emby).)
+- **And with Kodi on an NVIDIA Shield** (free, new in 1.0.6). A Kodi works like a Zidoo: its stops are copied
   everywhere and everything is copied to it, it's on Progress Reset and Watch Sync, and Live Poster shows what it plays.
   See [Kodi (NVIDIA Shield)](#kodi-nvidia-shield).
 - **Live Poster.** A TV or tablet outside each room shows the poster of what's playing there (on a Zidoo, Kodi, Plex,
@@ -56,7 +56,7 @@ Resume Relay is free to download. If it saves you some walking, you can
   that differ, and mark them watched or unwatched per player or on all players at once.
 - **Sleeping players catch up.** A player that's off, asleep, or on without its Home Theater app
   open gets its copies as soon as it's ready. Waiting copies are shown on that player's card and
-  kept for 120 days (you can change this in Settings).
+  kept for 120 days (you can change this in Settings → Syncing).
 - **Turn players on and off.** Each player has a power button like Z-Keeper's: red is off, green is
   on, and an orange ring spins while it's switching. **Launch HT** opens the Home Theater app.
 - **Copy all, then undo if needed.** On Progress Reset and Watch Sync, copy one player's progress or watched marks to
@@ -105,11 +105,11 @@ it walks you through the rest:
 5. **Copying.** With two or more players, choose to start copying now, or to stay in **Watch-only** mode, which shows
    on the Activity tab what it would copy without writing anything. Press **Start copying** when it looks right.
 
-Run it again any time from **Settings → Run Easy Setup**.
+Run it again any time from **Settings → Players → Run Easy Setup**.
 
 ## Plex
 
-The **Plex** card in **Settings** (the gear tab) sets it up:
+The **Plex** card in **Settings → Servers** (the gear tab) sets it up:
 
 1. **Sign in with Plex.** Enter the code it shows at [plex.tv/link](https://plex.tv/link) on any device signed in to
    Plex. Your Plex server is found by itself.
@@ -127,7 +127,7 @@ Plex doesn't keep a very early resume point (a stop in the first minute), the Ac
 
 ## Kodi (NVIDIA Shield)
 
-New in 1.0.6-beta.7, free. Resume Relay talks to Kodi itself, so it works with Kodi on an NVIDIA Shield or any other
+New in 1.0.6, free. Resume Relay talks to Kodi itself, so it works with Kodi on an NVIDIA Shield or any other
 Android TV box:
 
 1. **In Kodi**, open **Settings → Services → Control** and turn on **Allow remote control from applications on other
@@ -144,7 +144,7 @@ poster from Kodi's artwork), and Kodi's library is a library like the others for
 
 ## Jellyfin
 
-The **Jellyfin** card in **Settings** sets it up (it starts folded away: open it with the triangle):
+The **Jellyfin** card in **Settings → Servers** sets it up (it starts folded away: open it with the triangle):
 
 1. **Your server.** Resume Relay finds Jellyfin on the network by itself, or type its address (like `10.0.0.30:8096`).
 2. **Sign in as a Jellyfin administrator**, one of three ways: a **user name and password** (Resume Relay keeps only
@@ -161,7 +161,7 @@ Jellyfin has is rated by TMDB (looked up by the TMDB number Jellyfin keeps).
 
 ## Emby
 
-Free, new in 1.0.6-beta.9. Jellyfin began as a copy of Emby, so the **Emby** card in **Settings** works the same way as
+Free, new in 1.0.6. Jellyfin began as a copy of Emby, so the **Emby** card in **Settings → Servers** works the same way as
 Jellyfin's:
 
 1. **Your server.** Resume Relay finds Emby on the network by itself, or type its address (like `10.0.0.30:8096`).
@@ -208,7 +208,7 @@ copies of movies, so nothing is copied to or from it); its movie shows with the 
   Apps differ in how much they say; one that says nothing shows nothing. **What it sends** on the Apple TV's card shows
   exactly what each app says. Every title shows on the Activity tab, with the app it played in.
 - **Netflix** tells the Apple TV nothing, so Resume Relay reads the title from your Netflix account's **Viewing
-  Activity** instead (set it up in **Settings → Netflix**, and choose whose profile watches on which Apple TV).
+  Activity** instead (set it up in **Settings → Players → Netflix**, and choose whose profile watches on which Apple TV).
 - It uses the Apple TV's own remote protocol (as the iPhone's Remote does), through
   [AppleTvControlLibrary](https://github.com/oznetmaster/AppleTvControlLibrary) (MIT), a port of
   [pyatv](https://github.com/postlund/pyatv). Apple doesn't publish it, so a tvOS update could change it.
@@ -252,7 +252,7 @@ copies of movies, so nothing is copied to or from it); its movie shows with the 
 
 - Opens in its own window. Closing the window keeps it running in the tray, so bookmarks keep
   syncing. Right-click the tray icon to quit.
-- **Starts with Windows** by default, straight to the tray. Untick it in Settings or the tray menu.
+- **Starts with Windows** by default, straight to the tray. Untick it in Settings → App or the tray menu.
 - The first time you run it, Windows may show *"Windows protected your PC"* because the app isn't
   code-signed. Click **More info → Run anyway**. If Windows asks about network access, allow
   **Private networks**.

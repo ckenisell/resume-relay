@@ -180,17 +180,22 @@ Emby's libraries in Recently Added, Highly Acclaimed, the Feature Presentation l
 A TV, stick or tablet hung outside a room shows the poster of what that room is playing, framed by a foreground of your
 own design ("NOW SHOWING"…), and a slideshow when nothing is:
 
-- **Coming Soon:** posters you add.
+- **Coming Soon:** posters you add, and if you tick it, upcoming movies from TMDB (coming to theaters in your country
+  in the next 90 days, filtered by age rating and genre).
 - **Recently Watched:** the last 10 titles watched on the players you choose, from what Resume Relay saw and the
   players' own history.
 - **Recently Added:** the 10 newest movies and TV shows in your libraries (its built-in foreground says Now Available).
 - **Highly Acclaimed:** movies and series rated 8.0 or higher (or your own minimum) in your Plex, Zidoo, Kodi, Jellyfin and Emby
-  libraries: IMDb's rating, else TMDB's, else Rotten Tomatoes' audience score. 10 picked at random each round.
+  libraries: IMDb's rating, else TMDB's, else Rotten Tomatoes' audience score. 10 picked at random each round. Tick
+  **Add TMDB's Top Rated titles** to mix in titles you may not own (by TMDB score and votes, age rating, genre; up to
+  5 a round to start).
 - **Feature Presentation:** one movie, or one season of a TV show, that each screen chooses for itself, once per round.
 - **Trivia:** a few questions each round, each as two pictures in a row (the question, then its answer): from
   [Open Trivia DB](https://opentdb.com), from the movies in your libraries (name it from its tagline, its year, its
   director), and your own questions (one answer or multiple choice, with a picture or a poster from your library, or
   many at once from a spreadsheet).
+
+**Dim Screen** darkens the Now Showing poster (0% is black) for a screen in the same room as the TV.
 
 Every screen uses the settings for all screens, or its own for any part (its own Coming Soon posters, Highly Acclaimed
 from only some libraries, its own foregrounds…). Set it all up on the **Live Poster** tab. A **Kaleidescape** can be followed too (Live Poster only: it plays its own

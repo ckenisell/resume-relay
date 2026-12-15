@@ -62,6 +62,8 @@ Resume Relay is free to download. If it saves you some walking, you can
 - **Copy all, then undo if needed.** On Progress Reset and Watch Sync, copy one player's progress or watched marks to
   the others for every file in the list, and undo any batch from its Activity card.
 - **Tells you when there's a new version,** with the exact steps to update.
+- **Tells you when a newer Zidoo Home Theater app is out** (in beta), on the player's card and at the top of the page,
+  with a link to that chipset's update thread on the Zidoo forum.
 - **Catches up after downtime.** If Resume Relay was off, it reads the players when it starts and copies whatever
   was watched meanwhile (newest wins), with Undo.
 - **Easy to set up and move.** Easy Setup walks a new install through finding, naming and setting up each player,

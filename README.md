@@ -195,6 +195,10 @@ own design ("NOW SHOWING"…), and a slideshow when nothing is:
   director), and your own questions (one answer or multiple choice, with a picture or a poster from your library, or
   many at once from a spreadsheet).
 
+**Format badges** (in beta) show what the file that plays is, in the theme's marquee: 4K, Dolby Vision, Dolby Atmos,
+DTS:X, 3D, and the picture's real shape (2.39 : 1, IMAX), measured past the black bars. They take the theme's title
+color and effects, and you can use your own SVG badges. **Live Poster › Formats** lists every title's formats.
+
 **Dim Screen** darkens the Now Showing poster (0% is black) for a screen in the same room as the TV.
 
 Every screen uses the settings for all screens, or its own for any part (its own Coming Soon posters, Highly Acclaimed

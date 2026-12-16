@@ -62,8 +62,8 @@ Resume Relay is free to download. If it saves you some walking, you can
 - **Copy all, then undo if needed.** On Progress Reset and Watch Sync, copy one player's progress or watched marks to
   the others for every file in the list, and undo any batch from its Activity card.
 - **Tells you when there's a new version,** with the exact steps to update.
-- **Tells you when a newer Zidoo Home Theater app is out** (in beta), on the player's card and at the top of the page,
-  with a link to that chipset's update thread on the Zidoo forum.
+- **Tells you when a newer Zidoo Home Theater app is out** (new in 1.0.7), on the player's card and at the top of the
+  page, with a link to that chipset's update thread on the Zidoo forum. Click the HT version on a card to check now.
 - **Catches up after downtime.** If Resume Relay was off, it reads the players when it starts and copies whatever
   was watched meanwhile (newest wins), with Undo.
 - **Easy to set up and move.** Easy Setup walks a new install through finding, naming and setting up each player,
@@ -197,7 +197,7 @@ own design ("NOW SHOWING"…), and a slideshow when nothing is:
   director), and your own questions (one answer or multiple choice, with a picture or a poster from your library, or
   many at once from a spreadsheet).
 
-**Format badges** (in beta) show what the file that plays is, in the theme's marquee: 4K, Dolby Vision, Dolby Atmos,
+**Format badges** (new in 1.0.7) show what the file that plays is, in the theme's marquee: 4K, Dolby Vision, Dolby Atmos,
 DTS:X, 3D, and the picture's real shape (2.39 : 1, IMAX), measured past the black bars. They take the theme's title
 color and effects, and you can use your own SVG badges. **Live Poster › Formats** lists every title's formats.
 

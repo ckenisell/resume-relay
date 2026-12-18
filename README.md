@@ -200,6 +200,9 @@ own design ("NOW SHOWING"…), and a slideshow when nothing is:
 **Format badges** (new in 1.0.7) show what the file that plays is, in the theme's marquee: 4K, Dolby Vision, Dolby Atmos,
 DTS:X, 3D, and the picture's real shape (2.39 : 1, IMAX), measured past the black bars. They take the theme's title
 color and effects, and you can use your own SVG badges. **Live Poster › Formats** lists every title's formats.
+New in 1.0.8 (beta): sharper shape measuring (checked against Blu-ray.com: about 99% of 2D and 95% of 3D titles right),
+built-in aspect ratio badges for a 16:9 or a 2.39 : 1 screen, a **Format Badges** tab, and badge places for uploaded
+picture themes (Photoshop layers or a badges.json file).
 
 **Dim Screen** darkens the Now Showing poster (0% is black) for a screen in the same room as the TV.
 

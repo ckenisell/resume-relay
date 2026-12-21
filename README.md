@@ -33,7 +33,7 @@ Resume Relay is free to download. If it saves you some walking, you can
   points and watched marks then sync between the Zidoos, Plex, Jellyfin and Emby, in every direction. (Emby is new in
   1.0.6: see [Emby](#emby).)
 - **And with Kodi on an NVIDIA Shield** (free, new in 1.0.6). A Kodi works like a Zidoo: its stops are copied
-  everywhere and everything is copied to it, it's on Progress Reset and Watch Sync, and Live Poster shows what it plays.
+  everywhere and everything is copied to it, it's on Progress Sync and Watch Sync, and Live Poster shows what it plays.
   See [Kodi (NVIDIA Shield)](#kodi-nvidia-shield).
 - **Live Poster.** A TV or tablet outside each room shows the poster of what's playing there (on a Zidoo, Kodi, Plex,
   Jellyfin, Emby, a Kaleidescape or an Apple TV), and a slideshow when nothing is: Coming Soon, Recently Watched, Recently
@@ -49,7 +49,7 @@ Resume Relay is free to download. If it saves you some walking, you can
   straight away, and the other players clear their bookmark and watched mark too.
 - **Reset Progress from the Activity tab.** One button clears a file's bookmark and watched mark on
   every player.
-- **Progress Reset tab.** Read your players to see every file you've started, how far in it is on each
+- **Progress Sync tab.** Read your players to see every file you've started, how far in it is on each
   player and when it was last watched, sorted by title or date. Reset one file, or every episode of a
   TV show, on all players at once.
 - **Watch Sync tab.** See where each movie and episode is marked watched on every player, find the ones
@@ -59,7 +59,7 @@ Resume Relay is free to download. If it saves you some walking, you can
   kept for 120 days (you can change this in Settings → Syncing).
 - **Turn players on and off.** Each player has a power button like Z-Keeper's: red is off, green is
   on, and an orange ring spins while it's switching. **Launch HT** opens the Home Theater app.
-- **Copy all, then undo if needed.** On Progress Reset and Watch Sync, copy one player's progress or watched marks to
+- **Copy all, then undo if needed.** On Progress Sync and Watch Sync, copy one player's progress or watched marks to
   the others for every file in the list, and undo any batch from its Activity card.
 - **Tells you when there's a new version,** with the exact steps to update.
 - **Tells you when a newer Zidoo Home Theater app is out** (new in 1.0.7), on the player's card and at the top of the
@@ -174,7 +174,7 @@ Jellyfin's:
 4. **Add users.** Each becomes a player card on the Players tab, in green.
 
 Emby users get everything Jellyfin users do: copies in every direction (special features and trailer files included),
-Progress Reset, Watch Sync, Catch Up, Sync libraries, Special feature names, and Live Poster (what they play, and
+Progress Sync, Watch Sync, Catch Up, Sync libraries, Special feature names, and Live Poster (what they play, and
 Emby's libraries in Recently Added, Highly Acclaimed, the Feature Presentation list and trivia).
 
 ## Live Poster

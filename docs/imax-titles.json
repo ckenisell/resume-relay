@@ -1,0 +1,849 @@
+{
+ "version": 1,
+ "updated": "2026-12-21",
+ "about": "Known IMAX titles for Resume Relay's IMAX badge: made for IMAX, or the home release keeps the IMAX picture (on disc, or IMAX Enhanced streaming). Not titles merely shown in IMAX theaters. Suggest or report a title from Formats › Known IMAX titles.",
+ "titles": [
+  {
+   "title": "A Beautiful Planet",
+   "year": 2016,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Across the Sea of Time",
+   "year": 1995,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Africa's Elephant Kingdom",
+   "year": 1998,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Alaska: Spirit of the Wild",
+   "year": 1997,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Aliens of the Deep",
+   "year": 2005,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Amazon",
+   "year": 1997,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "America's Musical Journey",
+   "year": 2018,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Ant-Man and the Wasp",
+   "year": 2018,
+   "tmdb": 363088,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "year": 2023,
+   "tmdb": 640146,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Antarctica",
+   "year": 1991,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Arabia 3D",
+   "year": 2010,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Asteroid Hunters",
+   "year": 2020,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Avengers: Endgame",
+   "year": 2019,
+   "tmdb": 299534,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Avengers: Infinity War",
+   "year": 2018,
+   "tmdb": 299536,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Batman v Superman: Dawn of Justice",
+   "year": 2016,
+   "tmdb": 209112,
+   "kind": "disc",
+   "source": "4K (2021): IMAX scenes"
+  },
+  {
+   "title": "Bears",
+   "year": 2001,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Beavers",
+   "year": 1988,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Black Panther",
+   "year": 2018,
+   "tmdb": 284054,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Black Panther: Wakanda Forever",
+   "year": 2022,
+   "tmdb": 505642,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Black Widow",
+   "year": 2021,
+   "tmdb": 497698,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Blue Planet",
+   "year": 1990,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Born to Be Wild",
+   "year": 2011,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Bugs! 3D",
+   "year": 2003,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Captain America: Brave New World",
+   "year": 2025,
+   "tmdb": 822119,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Captain America: Civil War",
+   "year": 2016,
+   "tmdb": 271110,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Captain Marvel",
+   "year": 2019,
+   "tmdb": 299537,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Cirque du Soleil: Journey of Man",
+   "year": 2000,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Coral Reef Adventure",
+   "year": 2003,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Cosmic Voyage",
+   "year": 1996,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "The Dark Knight",
+   "year": 2008,
+   "tmdb": 155,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "The Dark Knight Rises",
+   "year": 2012,
+   "tmdb": 49026,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Deep Sea 3D",
+   "year": 2006,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Deep Sky",
+   "year": 2023,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Destiny in Space",
+   "year": 1994,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Dinosaurs Alive!",
+   "year": 2007,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Doctor Strange",
+   "year": 2016,
+   "tmdb": 284052,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "year": 2022,
+   "tmdb": 453395,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Dolphins",
+   "year": 2000,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Dolphins and Whales 3D: Tribes of the Ocean",
+   "year": 2008,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Dream Big: Engineering Our World",
+   "year": 2017,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "The Dream Is Alive",
+   "year": 1985,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Dunkirk",
+   "year": 2017,
+   "tmdb": 374720,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Encounter in the Third Dimension",
+   "year": 1999,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Eternals",
+   "year": 2021,
+   "tmdb": 524434,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Everest",
+   "year": 1998,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "The Fantastic Four: First Steps",
+   "year": 2025,
+   "tmdb": 617126,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Fires of Kuwait",
+   "year": 1992,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "First Man",
+   "year": 2018,
+   "tmdb": 369972,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX moon sequence"
+  },
+  {
+   "title": "Flight of the Butterflies",
+   "year": 2012,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Forces of Nature",
+   "year": 2004,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Galapagos",
+   "year": 1999,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Ghosts of the Abyss",
+   "year": 2003,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Grand Canyon Adventure: River at Risk",
+   "year": 2008,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Grand Canyon: The Hidden Secrets",
+   "year": 1984,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Guardians of the Galaxy",
+   "year": 2014,
+   "tmdb": 118340,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Guardians of the Galaxy Vol. 2",
+   "year": 2017,
+   "tmdb": 283995,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Guardians of the Galaxy Vol. 3",
+   "year": 2023,
+   "tmdb": 447365,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "How to Train Your Dragon",
+   "year": 2025,
+   "kind": "disc",
+   "source": "4K Collector's Edition: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Hubble 3D",
+   "year": 2010,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Humpback Whales",
+   "year": 2015,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "The Hunger Games: Catching Fire",
+   "year": 2013,
+   "tmdb": 101299,
+   "kind": "disc",
+   "source": "Blu-ray/4K: IMAX scenes"
+  },
+  {
+   "title": "Hurricane on the Bayou",
+   "year": 2006,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Interstellar",
+   "year": 2014,
+   "tmdb": 157336,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Into the Deep",
+   "year": 1994,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Iron Man",
+   "year": 2008,
+   "tmdb": 1726,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Island of Lemurs: Madagascar",
+   "year": 2014,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Island of the Sharks",
+   "year": 1999,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Jerusalem",
+   "year": 2013,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Journey into Amazing Caves",
+   "year": 2001,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Journey to the South Pacific",
+   "year": 2013,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Kilimanjaro: To the Roof of Africa",
+   "year": 2002,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "L5: First City in Space",
+   "year": 1996,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Legends of Flight",
+   "year": 2010,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Lewis & Clark: Great Journey West",
+   "year": 2002,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Lightyear",
+   "year": 2022,
+   "tmdb": 718789,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "The Living Sea",
+   "year": 1995,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Lost Worlds: Life in the Balance",
+   "year": 2001,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Magnificent Desolation: Walking on the Moon 3D",
+   "year": 2005,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Mark Twain's America",
+   "year": 1998,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "The Marvels",
+   "year": 2023,
+   "tmdb": 609681,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Michael Jordan to the Max",
+   "year": 2000,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Mission to Mir",
+   "year": 1997,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Mission: Impossible - Fallout",
+   "year": 2018,
+   "tmdb": 353081,
+   "kind": "disc",
+   "source": "4K: IMAX sequences"
+  },
+  {
+   "title": "Mummies: Secrets of the Pharaohs",
+   "year": 2007,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Mysteries of Egypt",
+   "year": 1998,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Mysteries of the Great Lakes",
+   "year": 2008,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "NASCAR 3D: The IMAX Experience",
+   "year": 2004,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "National Parks Adventure",
+   "year": 2016,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "No Time to Die",
+   "year": 2021,
+   "tmdb": 370172,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.90 IMAX scenes"
+  },
+  {
+   "title": "Nope",
+   "year": 2022,
+   "tmdb": 762504,
+   "kind": "disc",
+   "source": "4K/Blu-ray: IMAX scenes"
+  },
+  {
+   "title": "Oppenheimer",
+   "year": 2023,
+   "tmdb": 872585,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Pandas",
+   "year": 2018,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Project Hail Mary",
+   "year": 2026,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Queen Rock Montreal",
+   "year": 2024,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Ring of Fire",
+   "year": 1991,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Rocky Mountain Express",
+   "year": 2011,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Roving Mars",
+   "year": 2006,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Sea Monsters: A Prehistoric Adventure",
+   "year": 2007,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Search for the Great Sharks",
+   "year": 1995,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Shackleton's Antarctic Adventure",
+   "year": 2001,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "year": 2021,
+   "tmdb": 566525,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Sharks 3D",
+   "year": 2004,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Siegfried & Roy: The Magic Box",
+   "year": 1999,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Sinners",
+   "year": 2025,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Space Junk 3D",
+   "year": 2012,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Space Station 3D",
+   "year": 2002,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Special Effects: Anything Can Happen",
+   "year": 1996,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Star Trek Into Darkness",
+   "year": 2013,
+   "tmdb": 54138,
+   "kind": "disc",
+   "source": "4K: IMAX sequences"
+  },
+  {
+   "title": "Super Speedway",
+   "year": 1997,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Superman",
+   "year": 2025,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.90 IMAX throughout"
+  },
+  {
+   "title": "Superpower Dogs",
+   "year": 2019,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "T-Rex: Back to the Cretaceous",
+   "year": 1998,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Tenet",
+   "year": 2020,
+   "tmdb": 577922,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.78 IMAX scenes"
+  },
+  {
+   "title": "Thor: Love and Thunder",
+   "year": 2022,
+   "tmdb": 616037,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Thor: Ragnarok",
+   "year": 2017,
+   "tmdb": 284053,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "Titans of the Ice Age",
+   "year": 2013,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "To Fly!",
+   "year": 1976,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "To the Arctic",
+   "year": 2012,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Top Gun: Maverick",
+   "year": 2022,
+   "tmdb": 361743,
+   "kind": "disc",
+   "source": "4K/Blu-ray: 1.90 IMAX scenes"
+  },
+  {
+   "title": "Tornado Alley",
+   "year": 2011,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Transformers: Age of Extinction",
+   "year": 2014,
+   "tmdb": 91314,
+   "kind": "disc",
+   "source": "Blu-ray/4K: 1.90 IMAX scenes"
+  },
+  {
+   "title": "Transformers: Revenge of the Fallen",
+   "year": 2009,
+   "tmdb": 8373,
+   "kind": "disc",
+   "source": "Blu-ray: IMAX scenes"
+  },
+  {
+   "title": "Transformers: The Last Knight",
+   "year": 2017,
+   "tmdb": 335988,
+   "kind": "disc",
+   "source": "Blu-ray/4K: shifting IMAX ratios"
+  },
+  {
+   "title": "TRON: Ares",
+   "year": 2025,
+   "tmdb": 533533,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "TRON: Legacy",
+   "year": 2010,
+   "tmdb": 20526,
+   "kind": "enhanced",
+   "source": "Disney+ IMAX Enhanced (1.90)"
+  },
+  {
+   "title": "The Ultimate Wave Tahiti",
+   "year": 2010,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Ultimate X",
+   "year": 2002,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Under the Sea 3D",
+   "year": 2009,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Volcanoes of the Deep Sea",
+   "year": 2003,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Wild Ocean",
+   "year": 2008,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Wings of Courage",
+   "year": 1995,
+   "kind": "made",
+   "source": "Made for IMAX"
+  },
+  {
+   "title": "Wonder Woman 1984",
+   "year": 2020,
+   "tmdb": 464052,
+   "kind": "disc",
+   "source": "4K/Blu-ray: IMAX scenes"
+  },
+  {
+   "title": "Zack Snyder's Justice League",
+   "year": 2021,
+   "tmdb": 791373,
+   "kind": "disc",
+   "source": "1.33 IMAX framing throughout"
+  }
+ ]
+}

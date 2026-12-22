@@ -1,7 +1,7 @@
 {
- "version": 1,
- "updated": "2026-12-21",
- "about": "Known IMAX titles for Resume Relay's IMAX badge: made for IMAX, or the home release keeps the IMAX picture (on disc, or IMAX Enhanced streaming). Not titles merely shown in IMAX theaters. Suggest or report a title from Formats › Known IMAX titles.",
+ "version": 2,
+ "updated": "2026-12-22",
+ "about": "Known IMAX titles for Resume Relay's IMAX badge: made for IMAX, or the home release keeps the IMAX picture (on disc). Not titles merely shown in IMAX theaters. Suggest or report a title from Formats › Known IMAX titles.",
  "titles": [
   {
    "title": "A Beautiful Planet",
@@ -46,20 +46,6 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Ant-Man and the Wasp",
-   "year": 2018,
-   "tmdb": 363088,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Ant-Man and the Wasp: Quantumania",
-   "year": 2023,
-   "tmdb": 640146,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Antarctica",
    "year": 1991,
    "kind": "made",
@@ -76,20 +62,6 @@
    "year": 2020,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "Avengers: Endgame",
-   "year": 2019,
-   "tmdb": 299534,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Avengers: Infinity War",
-   "year": 2018,
-   "tmdb": 299536,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Batman v Superman: Dawn of Justice",
@@ -111,27 +83,6 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Black Panther",
-   "year": 2018,
-   "tmdb": 284054,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Black Panther: Wakanda Forever",
-   "year": 2022,
-   "tmdb": 505642,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Black Widow",
-   "year": 2021,
-   "tmdb": 497698,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Blue Planet",
    "year": 1990,
    "kind": "made",
@@ -148,27 +99,6 @@
    "year": 2003,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "Captain America: Brave New World",
-   "year": 2025,
-   "tmdb": 822119,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Captain America: Civil War",
-   "year": 2016,
-   "tmdb": 271110,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Captain Marvel",
-   "year": 2019,
-   "tmdb": 299537,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Cirque du Soleil: Journey of Man",
@@ -227,20 +157,6 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Doctor Strange",
-   "year": 2016,
-   "tmdb": 284052,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Doctor Strange in the Multiverse of Madness",
-   "year": 2022,
-   "tmdb": 453395,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Dolphins",
    "year": 2000,
    "kind": "made",
@@ -278,24 +194,10 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Eternals",
-   "year": 2021,
-   "tmdb": 524434,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Everest",
    "year": 1998,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "The Fantastic Four: First Steps",
-   "year": 2025,
-   "tmdb": 617126,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Fires of Kuwait",
@@ -347,27 +249,6 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Guardians of the Galaxy",
-   "year": 2014,
-   "tmdb": 118340,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 2",
-   "year": 2017,
-   "tmdb": 283995,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 3",
-   "year": 2023,
-   "tmdb": 447365,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "How to Train Your Dragon",
    "year": 2025,
    "kind": "disc",
@@ -410,13 +291,6 @@
    "year": 1994,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "Iron Man",
-   "year": 2008,
-   "tmdb": 1726,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Island of Lemurs: Madagascar",
@@ -473,13 +347,6 @@
    "source": "Made for IMAX"
   },
   {
-   "title": "Lightyear",
-   "year": 2022,
-   "tmdb": 718789,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "The Living Sea",
    "year": 1995,
    "kind": "made",
@@ -502,13 +369,6 @@
    "year": 1998,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "The Marvels",
-   "year": 2023,
-   "tmdb": 609681,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Michael Jordan to the Max",
@@ -593,12 +453,6 @@
    "source": "4K/Blu-ray: 1.78 IMAX scenes"
   },
   {
-   "title": "Queen Rock Montreal",
-   "year": 2024,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Ring of Fire",
    "year": 1991,
    "kind": "made",
@@ -633,13 +487,6 @@
    "year": 2001,
    "kind": "made",
    "source": "Made for IMAX"
-  },
-  {
-   "title": "Shang-Chi and the Legend of the Ten Rings",
-   "year": 2021,
-   "tmdb": 566525,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "Sharks 3D",
@@ -716,20 +563,6 @@
    "source": "4K/Blu-ray: 1.78 IMAX scenes"
   },
   {
-   "title": "Thor: Love and Thunder",
-   "year": 2022,
-   "tmdb": 616037,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "Thor: Ragnarok",
-   "year": 2017,
-   "tmdb": 284053,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
    "title": "Titans of the Ice Age",
    "year": 2013,
    "kind": "made",
@@ -780,20 +613,6 @@
    "tmdb": 335988,
    "kind": "disc",
    "source": "Blu-ray/4K: shifting IMAX ratios"
-  },
-  {
-   "title": "TRON: Ares",
-   "year": 2025,
-   "tmdb": 533533,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
-  },
-  {
-   "title": "TRON: Legacy",
-   "year": 2010,
-   "tmdb": 20526,
-   "kind": "enhanced",
-   "source": "Disney+ IMAX Enhanced (1.90)"
   },
   {
    "title": "The Ultimate Wave Tahiti",

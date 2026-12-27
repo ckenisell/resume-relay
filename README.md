@@ -302,7 +302,7 @@ services:
       # Players, names, settings and Activity are kept here, in a "data" folder next to this file.
       # Synology and some other NAS: create the "data" folder first, or the project won't start.
       - ./data:/data
-      # Optional (Live Poster): your movie and TV folders, read-only, so posters can come from them.
+      # Optional (Live Poster): your movie and TV folders, read-only, for posters and Format badges.
       # Remove the # and put your media shared folder's path on the left (see "Optional extras" below).
       # - /volume1/Media:/media:ro
     # Optional (Live Poster), Intel NAS with built-in graphics only: makes Live Poster's videos on the video hardware.
@@ -375,18 +375,18 @@ marked *Optional* in the docker-compose text. To add them later, edit the projec
 docker-compose.yml (Synology: **Container Manager → Project → resume-relay → YAML configurations**),
 then rebuild or redeploy the project.
 
-- **Posters from your movie folders.** Resume Relay looks for a poster next to each movie first
-  (`poster.jpg`, `<movie name>-poster.jpg`…). Inside the container it can only see the folders you
-  give it:
+- **Your movie folders, for posters and Format badges.** Resume Relay reads each title's file for its
+  Format badges (resolution, HDR, audio, aspect ratio) and looks for a poster next to it (`poster.jpg`,
+  `<movie name>-poster.jpg`…). Inside the container it can only see the folders you give it:
   1. Find your media shared folder's path on the NAS. Synology: in **File Station**, right-click the
      folder → **Properties**, and copy **Location** (for example `/volume1/Media`).
   2. In the docker-compose text, remove the `#` in front of `- /volume1/Media:/media:ro` and put your
      path on the left of the `:`. `:ro` means read-only: Resume Relay never changes your files.
-  3. In Resume Relay's **Live Poster** tab, open **Poster folders → + Add folder**: on the left, the
-     folder as your Zidoos see it (for example `smb://192.168.1.20/Media`), on the right `/media`.
-     Then **Save folders**.
+  3. Redeploy. Resume Relay finds the folder by itself: **Settings → Library folders** shows each share
+     your players use as *Reached*. Docker running on a different computer from the NAS? That page shows
+     the exact docker-compose lines to add for each share.
 
-  Without this, posters come from Plex, Jellyfin or the Zidoo instead.
+  Without this, posters come from Plex, Jellyfin or the Zidoo instead, and titles get no Format badges.
 - **Faster poster videos (Intel models only).** Live Poster's pictures are quick on any NAS; only the video choices of
   **Picture quality** (4K video, 1080p video) take real work. A NAS with an Intel processor that has built-in graphics
   (for example Synology DS220+, DS420+, DS720+, DS920+; check **Control Panel → Info Center** for the processor) can

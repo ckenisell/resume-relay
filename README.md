@@ -200,7 +200,7 @@ own design ("NOW SHOWING"…), and a slideshow when nothing is:
 **Format badges** (new in 1.0.7) show what the file that plays is, in the theme's marquee: 4K, Dolby Vision, Dolby Atmos,
 DTS:X, 3D, and the picture's real shape (2.39 : 1, IMAX), measured past the black bars. They take the theme's title
 color and effects, and you can use your own SVG badges. **Live Poster › Formats** lists every title's formats.
-New in 1.0.8 (beta): sharper shape measuring (checked against Blu-ray.com: about 99% of 2D and 95% of 3D titles right),
+New in 1.0.8: sharper shape measuring (checked against Blu-ray.com: about 99% of 2D and 95% of 3D titles right),
 built-in aspect ratio badges for a 16:9 or a 2.39 : 1 screen, a **Format Badges** tab, and badge places for uploaded
 picture themes (Photoshop layers or a badges.json file).
 
@@ -240,7 +240,7 @@ copies of movies, so nothing is copied to or from it); its movie shows with the 
   Make your own in the theme editor (a background you tint, your titles in any language, any Google font, gradients,
   glow, shadow, outline and your own pictures), or upload a .zip of pictures or videos made with the
   [template pack](docs/theme-template-pack.zip). Its Photoshop files have a **FORMAT BADGES** group: show the
-  `format-badges-*` layers you want, and the theme tells Resume Relay where the Format badges go (1.0.8 beta).
+  `format-badges-*` layers you want, and the theme tells Resume Relay where the Format badges go (new in 1.0.8).
 - **Foregrounds:** marquee designs are built in, one for each part; or your own 2160×3840 PNG/JPG/WebP or a 10–20
   second MP4 loop. A PNG or WebP with a see-through window goes in front of the poster (its frame and shadows fall on
   the poster); a JPG, an MP4 or a solid PNG goes behind it. The poster is 2000×3000, centered across and set low, which
@@ -262,6 +262,14 @@ copies of movies, so nothing is copied to or from it); its movie shows with the 
 - Avoid TVs that can get burn-in (OLED, plasma): a poster can stay up for hours.
 - **Docker:** pass the video hardware through (`devices: - /dev/dri:/dev/dri`) for hardware encoding; screen apps find
   Resume Relay with a broadcast on UDP port 47090 (host networking passes it through).
+
+## Subscriptions
+
+Copying resume points and watched marks is free, and so are Zidoo, Plex, Jellyfin, Emby and Kodi. Showing a
+Kaleidescape, Apple TV or PlayStation 5 on Live Poster needs activation: a 10-day free trial, then $80 a year for one
+player, $120 for two, or $140 for **Triple Play** (any 3), plus $40 for each player after that. A PlayStation counts as
+one player however many accounts it covers. Subscribe on the player's card or in Easy Setup; payments are by Stripe,
+and subscriptions are sold through Link (Stripe). Prices and policies: [ckenisell.github.io](https://ckenisell.github.io/#pricing).
 
 ## Windows app
 

@@ -86,7 +86,7 @@ Resume Relay is free to download. If it saves you some walking, you can
   - **Docker**, for example on a **Synology** NAS (DSM 7.2 or later, with Container Manager), a
     **uGreen** NAS (UGOS Pro, with the Docker app), QNAP, Unraid or TrueNAS. Intel/AMD and ARM
     (64-bit) are both supported. The container must use **host networking**.
-- Zidoo players with **Home Theater v5.1.11 (code 5111) or newer**, and/or **Kodi** (19 or newer) on an
+- Zidoo players with **Home Theater v5.1.17 (code 5117) or newer**, and/or **Kodi** (19 or newer) on an
   **NVIDIA Shield** or another Android TV box
 - Optional: a **Plex Media Server**, **Jellyfin** (10.9 or newer) or **Emby** server that reads the same network share as the Zidoos
 - Your video files on a network share (SMB or NFS) that all players use, so each file has the same
